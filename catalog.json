@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:25:02.5482161Z",
+  "generatedAt": "2026-12-13T04:54:49.3509298Z",
   "tools": [
     {
       "assets": [
@@ -256,30 +256,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.2.0/folders-cli-v0.2.0-windows-x86_64.zip",
-          "name": "folders-cli-v0.2.0-windows-x86_64.zip",
-          "sha256": "1e8da87b6947b34808c173128eeab63a031f12bd02e53a0a968f73567b9dd548",
-          "sizeBytes": 5670620
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.3.0/folders-cli-v0.3.0-windows-x86_64.zip",
+          "name": "folders-cli-v0.3.0-windows-x86_64.zip",
+          "sha256": "5208b25cbf159c695db9343e0536eeb96aed12af499b759a8fcbafdddaac4ddc",
+          "sizeBytes": 5692895
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.2.0/folders-cli.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.3.0/folders-cli.exe",
           "name": "folders-cli.exe",
-          "sha256": "355b2e6c6eaa608c0feb21624e229ec4cb53d301a11c986b571b47625c7f8c46",
-          "sizeBytes": 10094592
+          "sha256": "66dd559277d89755c858cc97440e1688de73f66e7b79011317fb9495b9bad612",
+          "sizeBytes": 10139648
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.2.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/folders-cli-v0.3.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "132a7f45f73a74cf0afc81bc9e9336d7d5ff3ee13fe5420666dba1df148d926c",
+          "sha256": "1d821a07b4e16c92599d5334538e2068c4d6c4c155690b8a18816e6c1306ee38",
           "sizeBytes": 186
         }
       ],
       "description": "Folders 收藏集命令行管理工具（分类、分组、收藏、收纳夹与全部视图）",
       "id": "folders-cli",
-      "name": "folders-cli v0.2.0",
-      "tag": "folders-cli-v0.2.0",
-      "updatedAt": "2026-12-13T03:25:02.5482161Z",
-      "version": "0.2.0"
+      "name": "folders-cli v0.3.0",
+      "tag": "folders-cli-v0.3.0",
+      "updatedAt": "2026-12-13T04:54:49.3509298Z",
+      "version": "0.3.0"
     },
     {
       "assets": [
