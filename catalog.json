@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:54:49.3509298Z",
+  "generatedAt": "2026-12-14T16:33:53.7808742Z",
   "tools": [
     {
       "assets": [
@@ -336,6 +336,34 @@
       "tag": "fw-release-protocol-v0.1.1",
       "updatedAt": "2026-12-05T00:16:10.1951309Z",
       "version": "0.1.1"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fwin-v0.2.0/fwin-v0.2.0-windows-x86_64.zip",
+          "name": "fwin-v0.2.0-windows-x86_64.zip",
+          "sha256": "e18b06a5c3fd5f7ab287a9f47e56922e152770e91896f9ee129b8f67368e56c4",
+          "sizeBytes": 618077
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fwin-v0.2.0/fwin.exe",
+          "name": "fwin.exe",
+          "sha256": "3a3e896aa9f57e9d3655d31acf147be7c868d26feb0b142d698292e487b76b4f",
+          "sizeBytes": 1462784
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fwin-v0.2.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "35090b0f7bfaf98bd3b57fb71600cb7865e9434c2b09ff003963f7865e1c898c",
+          "sizeBytes": 172
+        }
+      ],
+      "description": "Command-line control client for Fast Window",
+      "id": "fwin",
+      "name": "FastWindow CLI v0.2.0",
+      "tag": "fwin-v0.2.0",
+      "updatedAt": "2026-12-14T16:33:53.7808742Z",
+      "version": "0.2.0"
     },
     {
       "assets": [
