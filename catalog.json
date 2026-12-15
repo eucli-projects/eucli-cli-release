@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:36:52.2729135Z",
+  "generatedAt": "2026-12-15T19:37:09.3533969Z",
   "tools": [
     {
       "assets": [
@@ -308,6 +308,34 @@
       "tag": "eucli-run-v0.1.1",
       "updatedAt": "2026-12-04T22:02:19.7154271Z",
       "version": "0.1.1"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.1.0/eucli-tpl-v0.1.0-windows-x86_64.zip",
+          "name": "eucli-tpl-v0.1.0-windows-x86_64.zip",
+          "sha256": "bfbb68bb09331f60bec271d0b6ad5c76f0541115329af540415771da91393ae1",
+          "sizeBytes": 1525882
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.1.0/etpl.exe",
+          "name": "etpl.exe",
+          "sha256": "12fc2fff406c6fe90be9000d0c0f47875748301b65c5ddde13bd5984d6a5f950",
+          "sizeBytes": 3513344
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "8bd05cbe408efcce439de0f838627e7e1708a5eb1294e545dd6adbe2137333ce",
+          "sizeBytes": 177
+        }
+      ],
+      "description": "Pointer-based template preset materialization CLI with strict pre-flight checks (etpl)",
+      "id": "eucli-tpl",
+      "name": "eucli-tpl v0.1.0",
+      "tag": "eucli-tpl-v0.1.0",
+      "updatedAt": "2026-12-15T19:37:09.3533969Z",
+      "version": "0.1.0"
     },
     {
       "assets": [
