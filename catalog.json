@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:28:14.2249611Z",
+  "generatedAt": "2026-12-15T09:45:37.6610081Z",
   "tools": [
     {
       "assets": [
@@ -308,6 +308,34 @@
       "tag": "folders-cli-v0.3.0",
       "updatedAt": "2026-12-13T04:54:49.3509298Z",
       "version": "0.3.0"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-aidraw-v0.1.0/fw-aidraw-v0.1.0-windows-x86_64.zip",
+          "name": "fw-aidraw-v0.1.0-windows-x86_64.zip",
+          "sha256": "33f6d185eab2f0d8acc90364e7fb6cd29f697071817f818d710f9999c5dc85a3",
+          "sizeBytes": 5948019
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-aidraw-v0.1.0/fw-aidraw.exe",
+          "name": "fw-aidraw.exe",
+          "sha256": "88e791b4fd303833ab06f7c14fb3af45d2d641d514222f7613be3c3cafe8ac22",
+          "sizeBytes": 10636288
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-aidraw-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "c3a8aa554536a270770bdae9e0ec9ad563ce5644ffb9a699b19cdcd769ac9080",
+          "sizeBytes": 182
+        }
+      ],
+      "description": "ai-draw 独立外部控制命令行工具（管理供应商、ComfyUI 工作流、提示词库、参考图库、出图与调用生图）",
+      "id": "fw-aidraw",
+      "name": "fw-aidraw v0.1.0",
+      "tag": "fw-aidraw-v0.1.0",
+      "updatedAt": "2026-12-15T09:45:37.6610081Z",
+      "version": "0.1.0"
     },
     {
       "assets": [
