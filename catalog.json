@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:41:32.7964304Z",
+  "generatedAt": "2026-12-15T08:28:14.2249611Z",
   "tools": [
     {
       "assets": [
@@ -32,30 +32,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.0/compute-pilot-v0.5.0-windows-x86_64.zip",
-          "name": "compute-pilot-v0.5.0-windows-x86_64.zip",
-          "sha256": "cb2f034789988d0268386fe4e913b47ced90e119fa37d0d349fbf0e7ce059473",
-          "sizeBytes": 2955185
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/compute-pilot-v0.5.1-windows-x86_64.zip",
+          "name": "compute-pilot-v0.5.1-windows-x86_64.zip",
+          "sha256": "e3fd35ea06f3b6225974959577546f941adafb30afc5430138a85416dee1aa8b",
+          "sizeBytes": 2955099
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.0/compute-pilot.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/compute-pilot.exe",
           "name": "compute-pilot.exe",
-          "sha256": "665c75d022ae859eaa4a6de39593c5d66f488c1ee8627873ce2b08c3bf01156a",
+          "sha256": "21e589e6061b02b7902e24051f3f099283e87f7b3a0c6636404b80c21ec45ec0",
           "sizeBytes": 7002624
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "09b6bb0d806ce9a7796b88d69e5ec0b06d408b6e45f8f1cceea93bb20a81d351",
+          "sha256": "5cca8ef7cfc6fb34c78a506b5efc80734e635df7e78946fe17a92805c32cdac2",
           "sizeBytes": 190
         }
       ],
       "description": "Compute Pilot 独立无状态薄客户端命令行（遥控 compute-pilotd 微内核服务端与外置场景插件）",
       "id": "compute-pilot",
-      "name": "compute-pilot v0.5.0",
-      "tag": "compute-pilot-v0.5.0",
-      "updatedAt": "2026-12-15T05:41:32.7964304Z",
-      "version": "0.5.0"
+      "name": "compute-pilot v0.5.1",
+      "tag": "compute-pilot-v0.5.1",
+      "updatedAt": "2026-12-15T08:28:14.2249611Z",
+      "version": "0.5.1"
     },
     {
       "assets": [
