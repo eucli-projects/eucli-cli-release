@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:45:37.6610081Z",
+  "generatedAt": "2026-12-15T19:36:52.2729135Z",
   "tools": [
     {
       "assets": [
@@ -112,6 +112,34 @@
       "tag": "eucli-cli-release-protocol-v0.1.1",
       "updatedAt": "2026-12-05T00:16:27.9519697Z",
       "version": "0.1.1"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/eucli-ctx-v0.1.0-windows-x86_64.zip",
+          "name": "eucli-ctx-v0.1.0-windows-x86_64.zip",
+          "sha256": "03a5092c48f9dd97a208573de215fbd0684c20a6cd88f0b9a0bf9390fcec3b3f",
+          "sizeBytes": 3243459
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/ectx.exe",
+          "name": "ectx.exe",
+          "sha256": "3e5eae3cde9c306be74981c24eb5b5dd7601b5afe9bea61347dbf0d74886d1e6",
+          "sizeBytes": 7693824
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "c8a07d97bc7c55a76f8662415f13fd6d1212b849ab597f8392c895f916c6bce2",
+          "sizeBytes": 177
+        }
+      ],
+      "description": "Preset-driven context aggregation and retrieval CLI for AI agents (ectx)",
+      "id": "eucli-ctx",
+      "name": "eucli-ctx v0.1.0",
+      "tag": "eucli-ctx-v0.1.0",
+      "updatedAt": "2026-12-15T19:36:52.2729135Z",
+      "version": "0.1.0"
     },
     {
       "assets": [
