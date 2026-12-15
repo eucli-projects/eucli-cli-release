@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:37:09.3533969Z",
+  "generatedAt": "2026-12-15T21:41:41.0368751Z",
   "tools": [
     {
       "assets": [
@@ -116,30 +116,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/eucli-ctx-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-ctx-v0.1.0-windows-x86_64.zip",
-          "sha256": "03a5092c48f9dd97a208573de215fbd0684c20a6cd88f0b9a0bf9390fcec3b3f",
-          "sizeBytes": 3243459
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/eucli-ctx-v0.2.0-windows-x86_64.zip",
+          "name": "eucli-ctx-v0.2.0-windows-x86_64.zip",
+          "sha256": "31929b9564a37a23c18f105b30cc7f661e9a617c2889056c7d056ed5f4eeb730",
+          "sizeBytes": 1613430
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/ectx.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/ectx.exe",
           "name": "ectx.exe",
-          "sha256": "3e5eae3cde9c306be74981c24eb5b5dd7601b5afe9bea61347dbf0d74886d1e6",
-          "sizeBytes": 7693824
+          "sha256": "3088fb458e2544f23d1d3f87c06f70c616543adee538d62749ef92f54d73023e",
+          "sizeBytes": 3718144
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "c8a07d97bc7c55a76f8662415f13fd6d1212b849ab597f8392c895f916c6bce2",
+          "sha256": "a6f120d837565a388e4c3f1c87125d60fd32a81ea71d52e5666f6fd0c3dd6ecd",
           "sizeBytes": 177
         }
       ],
-      "description": "Preset-driven context aggregation and retrieval CLI for AI agents (ectx)",
+      "description": "Minimal unified preset context aggregation CLI with infinite placeholder nesting, zero-protocol commands, and curated portal (ectx)",
       "id": "eucli-ctx",
-      "name": "eucli-ctx v0.1.0",
-      "tag": "eucli-ctx-v0.1.0",
-      "updatedAt": "2026-12-15T19:36:52.2729135Z",
-      "version": "0.1.0"
+      "name": "eucli-ctx v0.2.0",
+      "tag": "eucli-ctx-v0.2.0",
+      "updatedAt": "2026-12-15T21:41:41.0368751Z",
+      "version": "0.2.0"
     },
     {
       "assets": [
