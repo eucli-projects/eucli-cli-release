@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:38:53.177866573Z",
+  "generatedAt": "2026-12-18T19:39:19.223800157Z",
   "tools": [
     {
       "assets": [
@@ -356,30 +356,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/eucli-run-v0.1.1-windows-x86_64.zip",
-          "name": "eucli-run-v0.1.1-windows-x86_64.zip",
-          "sha256": "d6c15f154925d518c6d31bcc394101eae4f686dc4275a960e8f7857ff75b1220",
-          "sizeBytes": 440496
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run-v0.1.2-windows-x86_64.zip",
+          "name": "eucli-run-v0.1.2-windows-x86_64.zip",
+          "sha256": "f45979cd7f7ecb391139c455382b226c5267f070eeccd1c2857a2ebe0d346884",
+          "sizeBytes": 440190
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/eucli-run.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run.exe",
           "name": "eucli-run.exe",
-          "sha256": "a21ea2f3cf94f13ba36cdd0db3e2ed31790deb56691e79fe2a5a59cd2191311b",
-          "sizeBytes": 1056768
+          "sha256": "3ed15a2091591cf4328b2b603dbc1f81b6b8da1540abd7aa2bbbc9576375ade2",
+          "sizeBytes": 1057280
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run-v0.1.2-linux-x86_64.tar.gz",
+          "name": "eucli-run-v0.1.2-linux-x86_64.tar.gz",
+          "sha256": "b86b26aa6ff6f7bd76272951675831c488147510cba003465c7dc37691dd6d89",
+          "sizeBytes": 623711
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run-linux-x86_64",
+          "name": "eucli-run-linux-x86_64",
+          "sha256": "90707435bc0c19517a6283c8c483b78e62f6667c3efbcb660f936950cf59aa31",
+          "sizeBytes": 1552528
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run-v0.1.2-linux-aarch64.tar.gz",
+          "name": "eucli-run-v0.1.2-linux-aarch64.tar.gz",
+          "sha256": "d0853431e08992cba10ce5f1d5b3c1ca1c49bdc65e33b7f4e9a5312f3a1bf45f",
+          "sizeBytes": 596814
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/eucli-run-linux-aarch64",
+          "name": "eucli-run-linux-aarch64",
+          "sha256": "3d1cdf586ab9444a1ef79ffd3dee63a8a1ce2a28d89f2d2585547d776c281a0e",
+          "sizeBytes": 1483896
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.2/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "76e03bccda0e9367ecb722bf6fd9e5ac79700b045c87c3e6049772039f9f69e3",
-          "sizeBytes": 182
+          "sha256": "c3f74653979904c2bc0a8f7d8d848d19dbff87d8de045419ec2238b4e54d3a65",
+          "sizeBytes": 568
         }
       ],
       "description": "Repository-agnostic, location-agnostic repository registration and command dispatch CLI",
       "id": "eucli-run",
-      "name": "eucli-run v0.1.1",
-      "tag": "eucli-run-v0.1.1",
-      "updatedAt": "2026-12-04T22:02:19.7154271Z",
-      "version": "0.1.1"
+      "name": "eucli-run v0.1.2",
+      "tag": "eucli-run-v0.1.2",
+      "updatedAt": "2026-12-18T19:39:19.223800157Z",
+      "version": "0.1.2"
     },
     {
       "assets": [
