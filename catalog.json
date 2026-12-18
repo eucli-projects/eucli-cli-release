@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:38:05.277453102Z",
+  "generatedAt": "2026-12-18T19:38:53.177866573Z",
   "tools": [
     {
       "assets": [
@@ -304,30 +304,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/eucli-release-v0.1.1-windows-x86_64.zip",
-          "name": "eucli-release-v0.1.1-windows-x86_64.zip",
-          "sha256": "5ceb56105ac7657024a1b0e226fc4e2be547b3dde00c7cb2c4a5eab43f18e66a",
-          "sizeBytes": 748451
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release-v0.1.2-windows-x86_64.zip",
+          "name": "eucli-release-v0.1.2-windows-x86_64.zip",
+          "sha256": "1980b27e685f86db53061ea3253d1ded7bb2eddc1284743ccae94c4b21d7a62a",
+          "sizeBytes": 748714
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/eucli-release.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release.exe",
           "name": "eucli-release.exe",
-          "sha256": "db0ab082e6d090645572de799116b865421b6bd92ecd568ca93d88f06ec9a1cd",
-          "sizeBytes": 1856000
+          "sha256": "128e0d5e4348858fd2e10184da63d493eea231af74895c10337420def2f50dc6",
+          "sizeBytes": 1857024
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release-v0.1.2-linux-x86_64.tar.gz",
+          "name": "eucli-release-v0.1.2-linux-x86_64.tar.gz",
+          "sha256": "d718aafe38b435d42fb3781abc0fe2a38f0d22c3f5dbf6a063a415800794f546",
+          "sizeBytes": 972155
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release-linux-x86_64",
+          "name": "eucli-release-linux-x86_64",
+          "sha256": "0a542e9e5177c39c88aec79571f8684343ad6443ee74c7531dfcfdbb53fd3719",
+          "sizeBytes": 2462056
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release-v0.1.2-linux-aarch64.tar.gz",
+          "name": "eucli-release-v0.1.2-linux-aarch64.tar.gz",
+          "sha256": "07dc3c450db8087153aa84a7ecd558bcc3c07d64faf0e32a593c2fb61f04ee8a",
+          "sizeBytes": 935758
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/eucli-release-linux-aarch64",
+          "name": "eucli-release-linux-aarch64",
+          "sha256": "854f4f0e9522a165bcf34dbcecdf072229162d2e572021634e1f16fc855c1138",
+          "sizeBytes": 2391064
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.2/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "99754a8dbcf1108724c64e12af2da4596d0099af14a305c9b1a00a6bee980638",
-          "sizeBytes": 190
+          "sha256": "9a8105ba010f58341b3cd95c5368bc4531f74ac5f86bd61152f0d763fabdc8d6",
+          "sizeBytes": 592
         }
       ],
       "description": "Generic transactional GitHub Release publisher and static JSON index maintainer",
       "id": "eucli-release",
-      "name": "eucli-release v0.1.1",
-      "tag": "eucli-release-v0.1.1",
-      "updatedAt": "2026-12-04T22:02:03.4748056Z",
-      "version": "0.1.1"
+      "name": "eucli-release v0.1.2",
+      "tag": "eucli-release-v0.1.2",
+      "updatedAt": "2026-12-18T19:38:53.177866573Z",
+      "version": "0.1.2"
     },
     {
       "assets": [
