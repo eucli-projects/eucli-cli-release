@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:34:15.61358022Z",
+  "generatedAt": "2026-12-22T21:47:43.829397724Z",
   "tools": [
     {
       "assets": [
@@ -560,34 +560,6 @@
       "tag": "fw-aidraw-v0.1.0",
       "updatedAt": "2026-12-15T09:45:37.6610081Z",
       "version": "0.1.0"
-    },
-    {
-      "assets": [
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.2/fw-dev-v0.1.2-windows-x86_64.zip",
-          "name": "fw-dev-v0.1.2-windows-x86_64.zip",
-          "sha256": "a548d842c3e837583a98b9a1bd9d7faca03668e9d5639f5b5009d3eb857741c3",
-          "sizeBytes": 525508
-        },
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.2/fw-dev.exe",
-          "name": "fw-dev.exe",
-          "sha256": "8e145bf5905490362ea7f8797f245c1bfb6051b5f4e308773f9bfd6f7a64a2df",
-          "sizeBytes": 1207296
-        },
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.2/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "sha256": "f9e55be9ff08e726b38d78074fbac71e873c0f5d043235d72fdb0aabf52de1cd",
-          "sizeBytes": 176
-        }
-      ],
-      "description": "Command-line client for the Fast Window dev console",
-      "id": "fw-dev",
-      "name": "fw-dev v0.1.2",
-      "tag": "fw-dev-v0.1.2",
-      "updatedAt": "2026-12-04T22:01:19.8337305Z",
-      "version": "0.1.2"
     },
     {
       "assets": [
