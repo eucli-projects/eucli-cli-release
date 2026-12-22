@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:33:41.621032264Z",
+  "generatedAt": "2026-12-22T21:34:15.61358022Z",
   "tools": [
     {
       "assets": [
@@ -456,30 +456,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.0/eucli-tpl-v0.2.0-windows-x86_64.zip",
-          "name": "eucli-tpl-v0.2.0-windows-x86_64.zip",
-          "sha256": "dffc9034b63afb008e90316732ac37ecc338ba387b59e2b2a8fa378b6f5bb0b6",
-          "sizeBytes": 3321906
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/eucli-tpl-v0.2.1-windows-x86_64.zip",
+          "name": "eucli-tpl-v0.2.1-windows-x86_64.zip",
+          "sha256": "cc17acebb069ad57638646170e094291ca62186cb4bc0b28b8d90398a3c9f05c",
+          "sizeBytes": 2905416
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.0/etpl.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/etpl.exe",
           "name": "etpl.exe",
-          "sha256": "622f319269ad5648f0928b5951d77c73d35864b947480f69f7a2eb89f60be75d",
-          "sizeBytes": 7858176
+          "sha256": "b952442ebf79213e8e2ea6bd1fbef4e0d99e3a006d9a6c2f1cd7635d91a700a8",
+          "sizeBytes": 6935552
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/eucli-tpl-v0.2.1-linux-x86_64.tar.gz",
+          "name": "eucli-tpl-v0.2.1-linux-x86_64.tar.gz",
+          "sha256": "17187fde3ba22b401dd83b06ffe08f3f3230ffc67d1d2084893555ca46b431ea",
+          "sizeBytes": 2834141
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/etpl-linux-x86_64",
+          "name": "etpl-linux-x86_64",
+          "sha256": "24b7ac7f7bebdcab4a044204e42e91563cc5ea9a6c798b97e23ad8fda115a030",
+          "sizeBytes": 6717588
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/eucli-tpl-v0.2.1-linux-aarch64.tar.gz",
+          "name": "eucli-tpl-v0.2.1-linux-aarch64.tar.gz",
+          "sha256": "262c6ee7d89df6bfe9f54d0a5414e60d7b2daddf734a60d44866d618d89a343f",
+          "sizeBytes": 2581329
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/etpl-linux-aarch64",
+          "name": "etpl-linux-aarch64",
+          "sha256": "76c7b385796aa6176f7c57e27d25953d4952f4d670014ee98c4ed2a401c2cace",
+          "sizeBytes": 6291604
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-tpl-v0.2.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "ac48b26c818b67266ac80b9e5430e6ca3a24bf78d7c37abac8dfcce4918e283e",
-          "sizeBytes": 177
+          "sha256": "d7abdd34bb3dcd898d4378d0b392e2db0e6b27f33ad5a8c0824d4bdc6ad7e345",
+          "sizeBytes": 553
         }
       ],
       "description": "Flat dual-source template materialization CLI with local pointers, clone-free GitHub pure source download, and two-phase zero-overwrite safety (etpl)",
       "id": "eucli-tpl",
-      "name": "eucli-tpl v0.2.0",
-      "tag": "eucli-tpl-v0.2.0",
-      "updatedAt": "2026-12-16T00:06:15.3060863Z",
-      "version": "0.2.0"
+      "name": "eucli-tpl v0.2.1",
+      "tag": "eucli-tpl-v0.2.1",
+      "updatedAt": "2026-12-22T21:34:15.61358022Z",
+      "version": "0.2.1"
     },
     {
       "assets": [
