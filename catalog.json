@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:39:19.223800157Z",
+  "generatedAt": "2026-12-22T11:47:23.649093965Z",
   "tools": [
     {
       "assets": [
@@ -520,30 +520,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/fw-release-protocol-v0.1.1-windows-x86_64.zip",
-          "name": "fw-release-protocol-v0.1.1-windows-x86_64.zip",
-          "sha256": "2ff01a93579d88289e01833156d4ffe8eec1c5aedcbc209a612999023f77ad80",
-          "sizeBytes": 904864
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-windows-x86_64.zip",
+          "name": "fw-release-protocol-v0.1.2-windows-x86_64.zip",
+          "sha256": "a5fde19a1aea7046b6ca9baa03d07ead3b82810fa9ca7a7a636a1241550047d2",
+          "sizeBytes": 907518
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/fw-release-protocol.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol.exe",
           "name": "fw-release-protocol.exe",
-          "sha256": "759d25b4363b2cecc4ade62e28fc1f4c5c1b340759f2285f2b022c4781af70da",
-          "sizeBytes": 2145792
+          "sha256": "9e5aca8a64e68f4b1a81cb54241959935c3d348615fb6a6c869ca06c3bdb44af",
+          "sizeBytes": 2153984
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-linux-x86_64.tar.gz",
+          "name": "fw-release-protocol-v0.1.2-linux-x86_64.tar.gz",
+          "sha256": "9318257be18607b50125f23c83658cb214a642492c37ce9feb275453304fcc83",
+          "sizeBytes": 1160291
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-linux-x86_64",
+          "name": "fw-release-protocol-linux-x86_64",
+          "sha256": "c6c6c0a25f0a94ed733adfbd0a51a28e31c1c26762b6724318c47113954197f4",
+          "sizeBytes": 2888808
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-linux-aarch64.tar.gz",
+          "name": "fw-release-protocol-v0.1.2-linux-aarch64.tar.gz",
+          "sha256": "10027a679d0c471cad2f3857590cbcb73c966f286eed6e9727730f7e31cdafec",
+          "sizeBytes": 1134093
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-linux-aarch64",
+          "name": "fw-release-protocol-linux-aarch64",
+          "sha256": "ebb30c85261095d5682a880efffce3f6549e322a15e53527738e60993a0014d8",
+          "sizeBytes": 2854320
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.2/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "3a6527ffec3dce9249dba42e08ef27f7b5f1b9ceab4df3ad0017686eeab93da4",
-          "sizeBytes": 202
+          "sha256": "22ec73f49117a85761ae060d557deeb3dcca15318ea31e27bc4f04adebca8bfa",
+          "sizeBytes": 628
         }
       ],
       "description": "FastWindow 应用商店发布协议工具：打包、离线校验、依赖一致性检查与发布事务编排",
       "id": "fw-release-protocol",
-      "name": "fw-release-protocol v0.1.1",
-      "tag": "fw-release-protocol-v0.1.1",
-      "updatedAt": "2026-12-05T00:16:10.1951309Z",
-      "version": "0.1.1"
+      "name": "fw-release-protocol v0.1.2",
+      "tag": "fw-release-protocol-v0.1.2",
+      "updatedAt": "2026-12-22T11:47:23.649093965Z",
+      "version": "0.1.2"
     },
     {
       "assets": [
