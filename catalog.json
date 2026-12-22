@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:47:43.829397724Z",
+  "generatedAt": "2026-12-22T21:53:27.596432281Z",
   "tools": [
     {
       "assets": [
@@ -268,30 +268,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/eucli-dw-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-dw-v0.1.0-windows-x86_64.zip",
-          "sha256": "26dc056a3fa84ce4c4ca198db7daf4519bd248ac054d46170f54be89b5bd504e",
-          "sizeBytes": 3070516
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw-v0.1.3-windows-x86_64.zip",
+          "name": "eucli-dw-v0.1.3-windows-x86_64.zip",
+          "sha256": "02f6862d8afa0d0df8ad56954354d5e224bbdeb40938efa07834db0d308589c6",
+          "sizeBytes": 2707906
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/eucli-dw.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw.exe",
           "name": "eucli-dw.exe",
-          "sha256": "4e7a2be995e054543c84724fa03f1b5863a3f8dc3a40b96c73ebc85887eac33a",
-          "sizeBytes": 7250432
+          "sha256": "7c2d0d974e3268ffeb31d5eecfd2d9963a5b44ad0c91c5eb9f67f1f4bfe0bb0a",
+          "sizeBytes": 6460928
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw-v0.1.3-linux-x86_64.tar.gz",
+          "name": "eucli-dw-v0.1.3-linux-x86_64.tar.gz",
+          "sha256": "09e4297d7150ab4d843cc81ed80e7c936bbd52be3f5ad8495a3f552d10428b9e",
+          "sizeBytes": 2662595
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw-linux-x86_64",
+          "name": "eucli-dw-linux-x86_64",
+          "sha256": "7abb1cb0861299d115cf13603c7ff814b2aae1f429b47959d1b9efa44b8433e0",
+          "sizeBytes": 6303892
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw-v0.1.3-linux-aarch64.tar.gz",
+          "name": "eucli-dw-v0.1.3-linux-aarch64.tar.gz",
+          "sha256": "204068bf3278149c2d423af30daec9f6c9942ee90d4adc4f5590174d72301888",
+          "sizeBytes": 2404676
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/eucli-dw-linux-aarch64",
+          "name": "eucli-dw-linux-aarch64",
+          "sha256": "6780f054ad236381a4e6560fe8bd3e60bc397948cc0a8cff39f39b9ed23fb8b8",
+          "sizeBytes": 5898388
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.3/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "13cad376bbb2a7d37c94413947b6ec44ca6525cdc3c6fb0b9932e245c72cc94f",
-          "sizeBytes": 180
+          "sha256": "948274cb049f00d5d38cc62c090f1ed13d192173678241226ca97f7ec631cdc0",
+          "sizeBytes": 562
         }
       ],
-      "description": "Eucli Deep Wiki 参考仓库命令行查询与管理工具",
+      "description": "Command-line query and management client for eucli-deep-wiki",
       "id": "eucli-dw",
-      "name": "eucli-dw v0.1.0",
-      "tag": "eucli-dw-v0.1.0",
-      "updatedAt": "2026-12-04T22:01:33.9476773Z",
-      "version": "0.1.0"
+      "name": "eucli-dw v0.1.3",
+      "tag": "eucli-dw-v0.1.3",
+      "updatedAt": "2026-12-22T21:53:27.596432281Z",
+      "version": "0.1.3"
     },
     {
       "assets": [
