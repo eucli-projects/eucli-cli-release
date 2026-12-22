@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:47:51.17536885Z",
+  "generatedAt": "2026-12-22T11:48:05.484171501Z",
   "tools": [
     {
       "assets": [
@@ -32,30 +32,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/compute-pilot-v0.5.1-windows-x86_64.zip",
-          "name": "compute-pilot-v0.5.1-windows-x86_64.zip",
-          "sha256": "e3fd35ea06f3b6225974959577546f941adafb30afc5430138a85416dee1aa8b",
-          "sizeBytes": 2955099
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot-v0.5.2-windows-x86_64.zip",
+          "name": "compute-pilot-v0.5.2-windows-x86_64.zip",
+          "sha256": "e83878b88b5dfd79ae7617ef0ff6a71703249239d0950d7b65f1ed121f27a505",
+          "sizeBytes": 2613541
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/compute-pilot.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot.exe",
           "name": "compute-pilot.exe",
-          "sha256": "21e589e6061b02b7902e24051f3f099283e87f7b3a0c6636404b80c21ec45ec0",
-          "sizeBytes": 7002624
+          "sha256": "c90621d42426320c4523c9865b0bcfba696bc13c83b944d09bc03fbf83e37284",
+          "sizeBytes": 6215168
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.1/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot-v0.5.2-linux-x86_64.tar.gz",
+          "name": "compute-pilot-v0.5.2-linux-x86_64.tar.gz",
+          "sha256": "6c25a4b2445a7647f0645f65e5b464573dff7b3441701190bdb51845e177602f",
+          "sizeBytes": 2562486
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot-linux-x86_64",
+          "name": "compute-pilot-linux-x86_64",
+          "sha256": "86abd7acf209357d8c9328433f351461e893d5b1e9e4ebaf77d194f71f03aa3c",
+          "sizeBytes": 6041784
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot-v0.5.2-linux-aarch64.tar.gz",
+          "name": "compute-pilot-v0.5.2-linux-aarch64.tar.gz",
+          "sha256": "120ce5de70a468e187e590883e0d20bb22685f842d8883cc4a82a23e0f120690",
+          "sizeBytes": 2320068
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/compute-pilot-linux-aarch64",
+          "name": "compute-pilot-linux-aarch64",
+          "sha256": "0f1768fd49e914eaa6512ea6451072459994d07fc6262bb1bf3044179370726a",
+          "sizeBytes": 5636280
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/compute-pilot-v0.5.2/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "5cca8ef7cfc6fb34c78a506b5efc80734e635df7e78946fe17a92805c32cdac2",
-          "sizeBytes": 190
+          "sha256": "09abe36a5f924af2c8a9a0ba0c0cfac6b3f2f73ceac24e29c857bfa2a68c7b00",
+          "sizeBytes": 592
         }
       ],
       "description": "Compute Pilot 独立无状态薄客户端命令行（遥控 compute-pilotd 微内核服务端与外置场景插件）",
       "id": "compute-pilot",
-      "name": "compute-pilot v0.5.1",
-      "tag": "compute-pilot-v0.5.1",
-      "updatedAt": "2026-12-15T08:28:14.2249611Z",
-      "version": "0.5.1"
+      "name": "compute-pilot v0.5.2",
+      "tag": "compute-pilot-v0.5.2",
+      "updatedAt": "2026-12-22T11:48:05.484171501Z",
+      "version": "0.5.2"
     },
     {
       "assets": [
