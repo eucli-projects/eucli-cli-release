@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:48:05.484171501Z",
+  "generatedAt": "2026-12-22T21:33:41.621032264Z",
   "tools": [
     {
       "assets": [
@@ -164,30 +164,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/eucli-ctx-v0.2.0-windows-x86_64.zip",
-          "name": "eucli-ctx-v0.2.0-windows-x86_64.zip",
-          "sha256": "31929b9564a37a23c18f105b30cc7f661e9a617c2889056c7d056ed5f4eeb730",
-          "sizeBytes": 1613430
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/eucli-ctx-v0.2.1-windows-x86_64.zip",
+          "name": "eucli-ctx-v0.2.1-windows-x86_64.zip",
+          "sha256": "f1b5035874e72a0357312c6afd4b6b04dd4a83f9abfc827e7c2045f3ca83b56d",
+          "sizeBytes": 1303612
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/ectx.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/ectx.exe",
           "name": "ectx.exe",
-          "sha256": "3088fb458e2544f23d1d3f87c06f70c616543adee538d62749ef92f54d73023e",
-          "sizeBytes": 3718144
+          "sha256": "17c171637ba07231bda6b57799b3437f12e34691c8037903d577ac243b065770",
+          "sizeBytes": 3008512
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/eucli-ctx-v0.2.1-linux-x86_64.tar.gz",
+          "name": "eucli-ctx-v0.2.1-linux-x86_64.tar.gz",
+          "sha256": "9db01a13ebdffda56cb0ff86f847d0216de95a806b3ec2ae1abe3fddd67adf1e",
+          "sizeBytes": 1249906
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/ectx-linux-x86_64",
+          "name": "ectx-linux-x86_64",
+          "sha256": "85d874bf33dc48e1849282751270720b51f885b7c408e858452e82f2238bd9e2",
+          "sizeBytes": 2855060
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/eucli-ctx-v0.2.1-linux-aarch64.tar.gz",
+          "name": "eucli-ctx-v0.2.1-linux-aarch64.tar.gz",
+          "sha256": "b6054b051956aaed222eddcf565f60adc0bf7ed929575d003894d9bd31f41624",
+          "sizeBytes": 1145796
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/ectx-linux-aarch64",
+          "name": "ectx-linux-aarch64",
+          "sha256": "41a23fdf4d7c1f04cb2233fb7bce6b126c5918602a302872d345cb0549e17844",
+          "sizeBytes": 2818196
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-ctx-v0.2.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "a6f120d837565a388e4c3f1c87125d60fd32a81ea71d52e5666f6fd0c3dd6ecd",
-          "sizeBytes": 177
+          "sha256": "64e134530906b1c38fa2b6f8792d64c8f1811dbf49cab20381d191faf88f5aee",
+          "sizeBytes": 553
         }
       ],
       "description": "Minimal unified preset context aggregation CLI with infinite placeholder nesting, zero-protocol commands, and curated portal (ectx)",
       "id": "eucli-ctx",
-      "name": "eucli-ctx v0.2.0",
-      "tag": "eucli-ctx-v0.2.0",
-      "updatedAt": "2026-12-15T21:41:41.0368751Z",
-      "version": "0.2.0"
+      "name": "eucli-ctx v0.2.1",
+      "tag": "eucli-ctx-v0.2.1",
+      "updatedAt": "2026-12-22T21:33:41.621032264Z",
+      "version": "0.2.1"
     },
     {
       "assets": [
