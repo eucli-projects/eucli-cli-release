@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:47:23.649093965Z",
+  "generatedAt": "2026-12-22T11:47:51.17536885Z",
   "tools": [
     {
       "assets": [
@@ -276,30 +276,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.2/eucli-recycle-v0.1.2-windows-x86_64.zip",
-          "name": "eucli-recycle-v0.1.2-windows-x86_64.zip",
-          "sha256": "a2296b831859b61dc8ec629d87d10aa1640e96d588d2f5e6565bde3f62de828a",
-          "sizeBytes": 350452
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.3/eucli-recycle-v0.1.3-windows-x86_64.zip",
+          "name": "eucli-recycle-v0.1.3-windows-x86_64.zip",
+          "sha256": "6f9d6565a92768a7cb686c1495bd34688fc446f969c60a20e8675d46e3a78fe9",
+          "sizeBytes": 350543
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.2/eucli-recycle.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.3/eucli-recycle.exe",
           "name": "eucli-recycle.exe",
-          "sha256": "e33e84e429c8a1394d1429ccb00ea0491066539584c39d89f1c3d0c7497f1b8f",
-          "sizeBytes": 729600
+          "sha256": "96f5eb260bb0c6ce0d203c66a6058199105cc6a4022862accd652ba475b0681d",
+          "sizeBytes": 730624
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.2/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-recycle-v0.1.3/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "bd4ecae841ef767f8eddd8b732d5621d65cbed8094833b5bcdbff28084f31e53",
+          "sha256": "73ac95280e8857782fc7c5e07bb4956164476035a7a930a91da0dfc8df61702b",
           "sizeBytes": 190
         }
       ],
       "description": "Safe Windows command-line interface to the system Recycle Bin",
       "id": "eucli-recycle",
-      "name": "eucli-recycle v0.1.2",
-      "tag": "eucli-recycle-v0.1.2",
-      "updatedAt": "2026-12-04T22:01:49.9852566Z",
-      "version": "0.1.2"
+      "name": "eucli-recycle v0.1.3",
+      "tag": "eucli-recycle-v0.1.3",
+      "updatedAt": "2026-12-22T11:47:51.17536885Z",
+      "version": "0.1.3"
     },
     {
       "assets": [
