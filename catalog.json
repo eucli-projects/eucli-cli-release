@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:53:27.596432281Z",
+  "generatedAt": "2026-12-22T22:21:04.859898576Z",
   "tools": [
     {
       "assets": [
@@ -316,34 +316,6 @@
       "tag": "eucli-dw-v0.1.3",
       "updatedAt": "2026-12-22T21:53:27.596432281Z",
       "version": "0.1.3"
-    },
-    {
-      "assets": [
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-inst-v0.1.0/eucli-inst-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-inst-v0.1.0-windows-x86_64.zip",
-          "sha256": "7406e13bed0ea20be18eb15729f7d67082e3e05b8de2fdcf4e873bef36f5a245",
-          "sizeBytes": 2370578
-        },
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-inst-v0.1.0/eucli-inst.exe",
-          "name": "eucli-inst.exe",
-          "sha256": "e6b68fa127ce728117726d5a8ae3a5477f487b115bb051868faad8972d34bdbe",
-          "sizeBytes": 5843456
-        },
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-inst-v0.1.0/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "sha256": "730939cdd19b64078ba889954672aa5ef7cf8a5ce24ad8291c7fd7edb64578bc",
-          "sizeBytes": 184
-        }
-      ],
-      "description": "eucli-inst 命令行薄客户端：跨仓库隔离实例租约分配、托管运行、观测体检与零污染核验",
-      "id": "eucli-inst",
-      "name": "eucli-inst v0.1.0",
-      "tag": "eucli-inst-v0.1.0",
-      "updatedAt": "2026-12-09T06:05:08.3662172Z",
-      "version": "0.1.0"
     },
     {
       "assets": [
