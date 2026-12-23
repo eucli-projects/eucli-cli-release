@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:22:23.6570179Z",
+  "generatedAt": "2026-12-23T15:23:10.1223964Z",
   "tools": [
     {
       "assets": [
@@ -1155,54 +1155,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-windows-x86_64.zip",
-          "name": "fw-release-protocol-v0.1.2-windows-x86_64.zip",
-          "sha256": "a5fde19a1aea7046b6ca9baa03d07ead3b82810fa9ca7a7a636a1241550047d2",
-          "sizeBytes": 907518
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-windows-x86_64.zip",
+          "name": "fw-release-protocol-v0.2.0-windows-x86_64.zip",
+          "sha256": "31c812f279fffa53bf1d8853933a37175bae3c82f8278a39696d8c0a0a333471",
+          "sizeBytes": 913881
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol.exe",
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol.exe",
           "name": "fw-release-protocol.exe",
-          "sha256": "9e5aca8a64e68f4b1a81cb54241959935c3d348615fb6a6c869ca06c3bdb44af",
-          "sizeBytes": 2153984
+          "sha256": "caa722bdd4371a3d68366ce35de3b459a2df02f9c6af887ad5ee1abca861b059",
+          "sizeBytes": 2170368
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-linux-x86_64.tar.gz",
-          "name": "fw-release-protocol-v0.1.2-linux-x86_64.tar.gz",
-          "sha256": "9318257be18607b50125f23c83658cb214a642492c37ce9feb275453304fcc83",
-          "sizeBytes": 1160291
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-linux-x86_64.tar.gz",
+          "name": "fw-release-protocol-v0.2.0-linux-x86_64.tar.gz",
+          "sha256": "0930b3beb268346e8445a1ce373956cdbfcd328e99dc3d9d8270bb3dfba386d1",
+          "sizeBytes": 1168036
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-linux-x86_64",
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-linux-x86_64",
           "name": "fw-release-protocol-linux-x86_64",
-          "sha256": "c6c6c0a25f0a94ed733adfbd0a51a28e31c1c26762b6724318c47113954197f4",
-          "sizeBytes": 2888808
+          "sha256": "9d64e29c9e8732a906d68532468f4187bfe033765d9df9d6e7a86e02c4c844b0",
+          "sizeBytes": 2910376
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-v0.1.2-linux-aarch64.tar.gz",
-          "name": "fw-release-protocol-v0.1.2-linux-aarch64.tar.gz",
-          "sha256": "10027a679d0c471cad2f3857590cbcb73c966f286eed6e9727730f7e31cdafec",
-          "sizeBytes": 1134093
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-linux-aarch64.tar.gz",
+          "name": "fw-release-protocol-v0.2.0-linux-aarch64.tar.gz",
+          "sha256": "40f59e58e4bfb3d73b9d64b3359f5ea80ce69e56cfe1031dcc5f5fae2a75cc2c",
+          "sizeBytes": 1142542
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/fw-release-protocol-linux-aarch64",
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-linux-aarch64",
           "name": "fw-release-protocol-linux-aarch64",
-          "sha256": "ebb30c85261095d5682a880efffce3f6549e322a15e53527738e60993a0014d8",
-          "sizeBytes": 2854320
+          "sha256": "278b47cf3e9dc70a50e7fee5f71c29208384df201f23c2a9c089654d9b59d058",
+          "sizeBytes": 2857944
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.1.2/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "22ec73f49117a85761ae060d557deeb3dcca15318ea31e27bc4f04adebca8bfa",
+          "sha256": "8d8a3b28e7552e8d5d846a17ad2ad2205feede243dbaad87e646917b4c1025ce",
           "sizeBytes": 628
         }
       ],
       "description": "FastWindow 应用商店发布协议工具：打包、离线校验、依赖一致性检查与发布事务编排",
       "id": "fw-release-protocol",
-      "name": "fw-release-protocol v0.1.2",
-      "tag": "fw-release-protocol-v0.1.2",
-      "updatedAt": "2026-12-22T11:47:23.649093965Z",
-      "version": "0.1.2",
+      "name": "fw-release-protocol v0.2.0",
+      "tag": "fw-release-protocol-v0.2.0",
+      "updatedAt": "2026-12-23T15:23:10.1223964Z",
+      "version": "0.2.0",
       "versions": [
         {
           "assets": [
@@ -1252,6 +1252,58 @@
           "tag": "fw-release-protocol-v0.1.2",
           "updatedAt": "2026-12-22T11:47:23.649093965Z",
           "version": "0.1.2"
+        },
+        {
+          "assets": [
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-windows-x86_64.zip",
+              "name": "fw-release-protocol-v0.2.0-windows-x86_64.zip",
+              "sha256": "31c812f279fffa53bf1d8853933a37175bae3c82f8278a39696d8c0a0a333471",
+              "sizeBytes": 913881
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol.exe",
+              "name": "fw-release-protocol.exe",
+              "sha256": "caa722bdd4371a3d68366ce35de3b459a2df02f9c6af887ad5ee1abca861b059",
+              "sizeBytes": 2170368
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-linux-x86_64.tar.gz",
+              "name": "fw-release-protocol-v0.2.0-linux-x86_64.tar.gz",
+              "sha256": "0930b3beb268346e8445a1ce373956cdbfcd328e99dc3d9d8270bb3dfba386d1",
+              "sizeBytes": 1168036
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-linux-x86_64",
+              "name": "fw-release-protocol-linux-x86_64",
+              "sha256": "9d64e29c9e8732a906d68532468f4187bfe033765d9df9d6e7a86e02c4c844b0",
+              "sizeBytes": 2910376
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-v0.2.0-linux-aarch64.tar.gz",
+              "name": "fw-release-protocol-v0.2.0-linux-aarch64.tar.gz",
+              "sha256": "40f59e58e4bfb3d73b9d64b3359f5ea80ce69e56cfe1031dcc5f5fae2a75cc2c",
+              "sizeBytes": 1142542
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/fw-release-protocol-linux-aarch64",
+              "name": "fw-release-protocol-linux-aarch64",
+              "sha256": "278b47cf3e9dc70a50e7fee5f71c29208384df201f23c2a9c089654d9b59d058",
+              "sizeBytes": 2857944
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/fw-release-protocol/releases/download/fw-release-protocol-v0.2.0/SHA256SUMS.txt",
+              "name": "SHA256SUMS.txt",
+              "sha256": "8d8a3b28e7552e8d5d846a17ad2ad2205feede243dbaad87e646917b4c1025ce",
+              "sizeBytes": 628
+            }
+          ],
+          "description": "FastWindow 应用商店发布协议工具：打包、离线校验、依赖一致性检查与发布事务编排",
+          "id": "fw-release-protocol",
+          "name": "fw-release-protocol v0.2.0",
+          "tag": "fw-release-protocol-v0.2.0",
+          "updatedAt": "2026-12-23T15:23:10.1223964Z",
+          "version": "0.2.0"
         }
       ]
     },
