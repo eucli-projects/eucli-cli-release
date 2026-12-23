@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:23:10.1223964Z",
+  "generatedAt": "2026-12-23T15:23:42.1216919Z",
   "tools": [
     {
       "assets": [
@@ -217,54 +217,54 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol-v0.2.0-windows-x86_64.zip",
-          "name": "eucli-cli-release-protocol-v0.2.0-windows-x86_64.zip",
-          "sha256": "b3f5ab43dde277b9ac6e623a6fa0476c7394a5a3493a8196c8b28fa1a05f67d6",
-          "sizeBytes": 913039
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-windows-x86_64.zip",
+          "name": "eucli-cli-release-protocol-v0.3.0-windows-x86_64.zip",
+          "sha256": "161857f3792f5d4ffb3824053cd8bb72e2929d09e665b1b0444330a7813faed6",
+          "sizeBytes": 924623
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol.exe",
           "name": "eucli-cli-release-protocol.exe",
-          "sha256": "c17ce000609ccff210452eef15d52b66f043f6b965c1418020e80e3086bc1d81",
-          "sizeBytes": 2184192
+          "sha256": "f84d8ccd77114169370afff8dcb64557dc75ed021c0c737af2c22b23e36fd0a0",
+          "sizeBytes": 2215424
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol-v0.2.0-linux-x86_64.tar.gz",
-          "name": "eucli-cli-release-protocol-v0.2.0-linux-x86_64.tar.gz",
-          "sha256": "5ce53bbee1ce07c1dc7b46c9c1a16090e896d45fb9227642957eb843e3914d3e",
-          "sizeBytes": 1162725
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-linux-x86_64.tar.gz",
+          "name": "eucli-cli-release-protocol-v0.3.0-linux-x86_64.tar.gz",
+          "sha256": "bf54ab03ce2f0bd6e3b1253835c4a4f39fcb04faaabf72d5f4badaa72b352e20",
+          "sizeBytes": 1176003
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol-linux-x86_64",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-linux-x86_64",
           "name": "eucli-cli-release-protocol-linux-x86_64",
-          "sha256": "5a83b730a326577e79756b545073af28e0d4e5b69edc63cbf4e385b18743c345",
-          "sizeBytes": 2910200
+          "sha256": "3d416de2d3fc70955f00a303e6b22847bde226faa14b7e219ccb5dee3ebcd8c2",
+          "sizeBytes": 2946176
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol-v0.2.0-linux-aarch64.tar.gz",
-          "name": "eucli-cli-release-protocol-v0.2.0-linux-aarch64.tar.gz",
-          "sha256": "044c05fbabd1797ba4e069a88da3aaa82fac7655ce172a5d5a507e9b682b6f04",
-          "sizeBytes": 1138145
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-linux-aarch64.tar.gz",
+          "name": "eucli-cli-release-protocol-v0.3.0-linux-aarch64.tar.gz",
+          "sha256": "3708fbdcfc848725b0240d36229281c1512516a1ea457ef8306143f012f259a9",
+          "sizeBytes": 1153351
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/eucli-cli-release-protocol-linux-aarch64",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-linux-aarch64",
           "name": "eucli-cli-release-protocol-linux-aarch64",
-          "sha256": "11e43dc0f71d81321fbb02f4b88467168774df415f00cc462acd0e9d5c968951",
-          "sizeBytes": 2866072
+          "sha256": "c53e2890bf7e9c03199bc1ad27e60a3d8ce22043c9664dfa2cda825d1ccc0601",
+          "sizeBytes": 2877000
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.2.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "0ce1d47465e0354c857c716b706ace541c971b2c370d09cfb2c32217c4c7b3fb",
+          "sha256": "2a350497c373c7f8152a12dc20868b568df600f993d5e236b08bc9bff5ddfe53",
           "sizeBytes": 670
         }
       ],
       "description": "Eucli CLI 通道发布协议工具：统一三件套封装、离线校验与发布事务编排",
       "id": "eucli-cli-release-protocol",
-      "name": "eucli-cli-release-protocol v0.2.0",
-      "tag": "eucli-cli-release-protocol-v0.2.0",
-      "updatedAt": "2026-12-18T19:36:42.161646154Z",
-      "version": "0.2.0",
+      "name": "eucli-cli-release-protocol v0.3.0",
+      "tag": "eucli-cli-release-protocol-v0.3.0",
+      "updatedAt": "2026-12-23T15:23:42.1216919Z",
+      "version": "0.3.0",
       "versions": [
         {
           "assets": [
@@ -314,6 +314,58 @@
           "tag": "eucli-cli-release-protocol-v0.2.0",
           "updatedAt": "2026-12-18T19:36:42.161646154Z",
           "version": "0.2.0"
+        },
+        {
+          "assets": [
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-windows-x86_64.zip",
+              "name": "eucli-cli-release-protocol-v0.3.0-windows-x86_64.zip",
+              "sha256": "161857f3792f5d4ffb3824053cd8bb72e2929d09e665b1b0444330a7813faed6",
+              "sizeBytes": 924623
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol.exe",
+              "name": "eucli-cli-release-protocol.exe",
+              "sha256": "f84d8ccd77114169370afff8dcb64557dc75ed021c0c737af2c22b23e36fd0a0",
+              "sizeBytes": 2215424
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-linux-x86_64.tar.gz",
+              "name": "eucli-cli-release-protocol-v0.3.0-linux-x86_64.tar.gz",
+              "sha256": "bf54ab03ce2f0bd6e3b1253835c4a4f39fcb04faaabf72d5f4badaa72b352e20",
+              "sizeBytes": 1176003
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-linux-x86_64",
+              "name": "eucli-cli-release-protocol-linux-x86_64",
+              "sha256": "3d416de2d3fc70955f00a303e6b22847bde226faa14b7e219ccb5dee3ebcd8c2",
+              "sizeBytes": 2946176
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-v0.3.0-linux-aarch64.tar.gz",
+              "name": "eucli-cli-release-protocol-v0.3.0-linux-aarch64.tar.gz",
+              "sha256": "3708fbdcfc848725b0240d36229281c1512516a1ea457ef8306143f012f259a9",
+              "sizeBytes": 1153351
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/eucli-cli-release-protocol-linux-aarch64",
+              "name": "eucli-cli-release-protocol-linux-aarch64",
+              "sha256": "c53e2890bf7e9c03199bc1ad27e60a3d8ce22043c9664dfa2cda825d1ccc0601",
+              "sizeBytes": 2877000
+            },
+            {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release-protocol/releases/download/eucli-cli-release-protocol-v0.3.0/SHA256SUMS.txt",
+              "name": "SHA256SUMS.txt",
+              "sha256": "2a350497c373c7f8152a12dc20868b568df600f993d5e236b08bc9bff5ddfe53",
+              "sizeBytes": 670
+            }
+          ],
+          "description": "Eucli CLI 通道发布协议工具：统一三件套封装、离线校验与发布事务编排",
+          "id": "eucli-cli-release-protocol",
+          "name": "eucli-cli-release-protocol v0.3.0",
+          "tag": "eucli-cli-release-protocol-v0.3.0",
+          "updatedAt": "2026-12-23T15:23:42.1216919Z",
+          "version": "0.3.0"
         }
       ]
     },
