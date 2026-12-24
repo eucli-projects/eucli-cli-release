@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:23:42.1216919Z",
+  "generatedAt": "2026-12-24T16:27:24.257Z",
   "tools": [
     {
       "assets": [
@@ -318,56 +318,56 @@
       ]
     },
     {
+      "id": "eucli-doc-manager",
+      "name": "eucli-doc-manager v0.4.0",
+      "version": "0.4.0",
+      "tag": "eucli-doc-manager-v0.4.0",
+      "description": "Zero-pollution documentation health & Git dependency anchor checker (edm)",
+      "updatedAt": "2026-12-24T16:27:24.257Z",
       "assets": [
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/eucli-doc-manager-v0.3.1-windows-x86_64.zip",
-          "name": "eucli-doc-manager-v0.3.1-windows-x86_64.zip",
-          "sha256": "61747ff782dddd3141012926e704debcb7638a186465098f60ea8f9901708a23",
-          "sizeBytes": 1085342
+          "name": "eucli-doc-manager-v0.4.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-windows-x86_64.zip",
+          "sha256": "a6631d89fc3c3720395267609fe842d335b46e7f0069ad80a0666cc102edd5e5",
+          "sizeBytes": 1121315
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/edm.exe",
           "name": "edm.exe",
-          "sha256": "14bc79832c7b2ce2c71dc730a871a2478f606dfda632e49cfd65b3f185fb1f34",
-          "sizeBytes": 2735616
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm.exe",
+          "sha256": "01f44990f98edfb6a683976a7e66d01fb3f278c95e9e0a2fdd24bfb8696f1c40",
+          "sizeBytes": 2724864
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/eucli-doc-manager-v0.3.1-linux-x86_64.tar.gz",
-          "name": "eucli-doc-manager-v0.3.1-linux-x86_64.tar.gz",
-          "sha256": "5d607a826a10779c0e0d7657c848b6d07662f997bdd51a665b3819c454524472",
-          "sizeBytes": 1372187
+          "name": "eucli-doc-manager-v0.4.0-linux-x86_64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-linux-x86_64.tar.gz",
+          "sha256": "09e2073cc53ac168929e5970fceb7dce497458b30539888063a7c792b97c41e5",
+          "sizeBytes": 1392795
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/edm-linux-x86_64",
           "name": "edm-linux-x86_64",
-          "sha256": "779820ef65140460211f63caae479d44121ab584db2f8783a50f65e6ce2e7f74",
-          "sizeBytes": 3581832
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm-linux-x86_64",
+          "sha256": "10dfb82d0ee2a92ed32b478cc2c337f880f6f4aebdfe52fbfbc5a607d5dfc50b",
+          "sizeBytes": 3571176
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/eucli-doc-manager-v0.3.1-linux-aarch64.tar.gz",
-          "name": "eucli-doc-manager-v0.3.1-linux-aarch64.tar.gz",
-          "sha256": "d6614bf43672bc1b45a573359110eada75573ee82d63b2c0a0a3e681cf7f8f10",
-          "sizeBytes": 1292380
+          "name": "eucli-doc-manager-v0.4.0-linux-aarch64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-linux-aarch64.tar.gz",
+          "sha256": "9cdef3e98d9785b2379b79c87669b7c5822310c7297f47b2a3090fb6d4d9f252",
+          "sizeBytes": 1334750
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/edm-linux-aarch64",
           "name": "edm-linux-aarch64",
-          "sha256": "6b770d40d02170bbdad3461904b3b4eb08aa0ef19dfe91a5f7f350a859032875",
-          "sizeBytes": 3421512
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm-linux-aarch64",
+          "sha256": "e00665c1eb066f28f1ada1d6157daa19b877753489c8870de2bc032676bc3856",
+          "sizeBytes": 3415656
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.3.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "a6c2f9dfea0ac4a7df866756d4b705ba365c874edcfcea9ca3cb3d75f8abdea6",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/SHA256SUMS.txt",
+          "sha256": "63851f90d0c5a02ce9c8e6e2c947473d37e2d6d99b4345da6390b0b4137815ca",
           "sizeBytes": 574
         }
       ],
-      "description": "Zero-pollution documentation health & Git dependency anchor checker (edm)",
-      "id": "eucli-doc-manager",
-      "name": "eucli-doc-manager v0.3.1",
-      "tag": "eucli-doc-manager-v0.3.1",
-      "updatedAt": "2026-12-18T19:38:05.277453102Z",
-      "version": "0.3.1",
       "versions": [
         {
           "assets": [
@@ -417,6 +417,55 @@
           "tag": "eucli-doc-manager-v0.3.1",
           "updatedAt": "2026-12-18T19:38:05.277453102Z",
           "version": "0.3.1"
+        },
+        {
+          "version": "0.4.0",
+          "tag": "eucli-doc-manager-v0.4.0",
+          "updatedAt": "2026-12-24T16:27:24.257Z",
+          "assets": [
+            {
+              "name": "eucli-doc-manager-v0.4.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-windows-x86_64.zip",
+              "sha256": "a6631d89fc3c3720395267609fe842d335b46e7f0069ad80a0666cc102edd5e5",
+              "sizeBytes": 1121315
+            },
+            {
+              "name": "edm.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm.exe",
+              "sha256": "01f44990f98edfb6a683976a7e66d01fb3f278c95e9e0a2fdd24bfb8696f1c40",
+              "sizeBytes": 2724864
+            },
+            {
+              "name": "eucli-doc-manager-v0.4.0-linux-x86_64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-linux-x86_64.tar.gz",
+              "sha256": "09e2073cc53ac168929e5970fceb7dce497458b30539888063a7c792b97c41e5",
+              "sizeBytes": 1392795
+            },
+            {
+              "name": "edm-linux-x86_64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm-linux-x86_64",
+              "sha256": "10dfb82d0ee2a92ed32b478cc2c337f880f6f4aebdfe52fbfbc5a607d5dfc50b",
+              "sizeBytes": 3571176
+            },
+            {
+              "name": "eucli-doc-manager-v0.4.0-linux-aarch64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/eucli-doc-manager-v0.4.0-linux-aarch64.tar.gz",
+              "sha256": "9cdef3e98d9785b2379b79c87669b7c5822310c7297f47b2a3090fb6d4d9f252",
+              "sizeBytes": 1334750
+            },
+            {
+              "name": "edm-linux-aarch64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/edm-linux-aarch64",
+              "sha256": "e00665c1eb066f28f1ada1d6157daa19b877753489c8870de2bc032676bc3856",
+              "sizeBytes": 3415656
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-doc-manager/releases/download/eucli-doc-manager-v0.4.0/SHA256SUMS.txt",
+              "sha256": "63851f90d0c5a02ce9c8e6e2c947473d37e2d6d99b4345da6390b0b4137815ca",
+              "sizeBytes": 574
+            }
+          ]
         }
       ]
     },
