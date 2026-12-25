@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:27:24.257Z",
+  "generatedAt": "2026-12-25T10:42:02.173Z",
   "tools": [
     {
       "assets": [
@@ -999,32 +999,32 @@
       ]
     },
     {
+      "id": "hyp-cli",
+      "name": "hyp-cli v0.2.6",
+      "version": "0.2.6",
+      "tag": "hyp-cli-v0.2.6",
+      "description": "Unified read/write CLI for HyperCortex knowledge base",
+      "updatedAt": "2026-12-25T10:42:02.173Z",
       "assets": [
         {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.5/hyp-cli-v0.2.5-windows-x86_64.zip",
-          "name": "hyp-cli-v0.2.5-windows-x86_64.zip",
-          "sha256": "ac31a1ec828f0cb022e71f1e131fe40bfdc92d17fc0b40dab31f5b1f7c20d617",
-          "sizeBytes": 6328151
+          "name": "hyp-cli-v0.2.6-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/hyp-cli-v0.2.6-windows-x86_64.zip",
+          "sha256": "57e131dab57646fec42181640aa646a6c7f4315bee9c6e9b0baa6ea57a110aa6",
+          "sizeBytes": 3418037
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.5/hyp.exe",
           "name": "hyp.exe",
-          "sha256": "801c6d28e3e19c4bba142e5bc6909fa1255d91f491920351a013baecc5f42e30",
-          "sizeBytes": 11463168
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/hyp.exe",
+          "sha256": "324952872537b39fe74a539909a002f4122c98cce868762e91e43fd99a2bbb61",
+          "sizeBytes": 8155136
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.5/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "3aee9728d680e8da8932b0d8a428abad1775eab2c3f9fe4664865dfa4356e4eb",
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/SHA256SUMS.txt",
+          "sha256": "e70b3302f2be7ca63ae51ffe617109852b74d31ba539667c49b55e7230253df7",
           "sizeBytes": 174
         }
       ],
-      "description": "Unified read/write CLI for HyperCortex knowledge base",
-      "id": "hyp-cli",
-      "name": "hyp-cli v0.2.5",
-      "tag": "hyp-cli-v0.2.5",
-      "updatedAt": "2026-12-07T10:05:50.3458546Z",
-      "version": "0.2.5",
       "versions": [
         {
           "assets": [
@@ -1050,6 +1050,31 @@
           "tag": "hyp-cli-v0.2.5",
           "updatedAt": "2026-12-07T10:05:50.3458546Z",
           "version": "0.2.5"
+        },
+        {
+          "version": "0.2.6",
+          "tag": "hyp-cli-v0.2.6",
+          "updatedAt": "2026-12-25T10:42:02.173Z",
+          "assets": [
+            {
+              "name": "hyp-cli-v0.2.6-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/hyp-cli-v0.2.6-windows-x86_64.zip",
+              "sha256": "57e131dab57646fec42181640aa646a6c7f4315bee9c6e9b0baa6ea57a110aa6",
+              "sizeBytes": 3418037
+            },
+            {
+              "name": "hyp.exe",
+              "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/hyp.exe",
+              "sha256": "324952872537b39fe74a539909a002f4122c98cce868762e91e43fd99a2bbb61",
+              "sizeBytes": 8155136
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/hyp-cli-v0.2.6/SHA256SUMS.txt",
+              "sha256": "e70b3302f2be7ca63ae51ffe617109852b74d31ba539667c49b55e7230253df7",
+              "sizeBytes": 174
+            }
+          ]
         }
       ]
     }
