@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:42:02.173Z",
+  "generatedAt": "2026-12-26T12:52:06.937Z",
   "tools": [
     {
       "assets": [
@@ -160,32 +160,32 @@
       ]
     },
     {
+      "id": "eucli-cf",
+      "name": "eucli-cf v0.6.0",
+      "version": "0.6.0",
+      "tag": "eucli-cf-v0.6.0",
+      "description": "eucli-code-factory 的命令行客户端：仓库与开发空间登记、只读分支与 Git 查询",
+      "updatedAt": "2026-12-26T12:52:06.937Z",
       "assets": [
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.5.2/eucli-cf-v0.5.2-windows-x86_64.zip",
-          "name": "eucli-cf-v0.5.2-windows-x86_64.zip",
-          "sha256": "8eb97ae611062397402a81674d7fea86506ad6d4bdd954edeaeecaab34d09569",
-          "sizeBytes": 3193745
+          "name": "eucli-cf-v0.6.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/eucli-cf-v0.6.0-windows-x86_64.zip",
+          "sha256": "2fe921d06d8f35eb88bef249498135fd105fc31186735d5089d0c237f08bf273",
+          "sizeBytes": 2937489
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.5.2/eucli-cf.exe",
           "name": "eucli-cf.exe",
-          "sha256": "8d4af5c5389d9e3728f60781ce395e42921201d9be98edf2bb9109baa7f1f3de",
-          "sizeBytes": 7638528
+          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/eucli-cf.exe",
+          "sha256": "f4e0fcbbcb778e7d612777a89d3659da286737be1df63e716d7e2dcc72620e6e",
+          "sizeBytes": 6971392
         },
         {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.5.2/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "e771ad8c6c75ee415f613a5497373a825947f5184a62083c1c710a19709e6eb3",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/SHA256SUMS.txt",
+          "sha256": "42f5fef31aa126712cd737c3234e4e9cb05895b99e37de99fd017634211eed70",
           "sizeBytes": 180
         }
       ],
-      "description": "eucli-code-factory 的命令行客户端：开分支、端口、PR 看板、指南与体系反馈",
-      "id": "eucli-cf",
-      "name": "eucli-cf v0.5.2",
-      "tag": "eucli-cf-v0.5.2",
-      "updatedAt": "2026-12-04T22:01:02.7552576Z",
-      "version": "0.5.2",
       "versions": [
         {
           "assets": [
@@ -211,6 +211,31 @@
           "tag": "eucli-cf-v0.5.2",
           "updatedAt": "2026-12-04T22:01:02.7552576Z",
           "version": "0.5.2"
+        },
+        {
+          "version": "0.6.0",
+          "tag": "eucli-cf-v0.6.0",
+          "updatedAt": "2026-12-26T12:52:06.937Z",
+          "assets": [
+            {
+              "name": "eucli-cf-v0.6.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/eucli-cf-v0.6.0-windows-x86_64.zip",
+              "sha256": "2fe921d06d8f35eb88bef249498135fd105fc31186735d5089d0c237f08bf273",
+              "sizeBytes": 2937489
+            },
+            {
+              "name": "eucli-cf.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/eucli-cf.exe",
+              "sha256": "f4e0fcbbcb778e7d612777a89d3659da286737be1df63e716d7e2dcc72620e6e",
+              "sizeBytes": 6971392
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/eucli-cf-v0.6.0/SHA256SUMS.txt",
+              "sha256": "42f5fef31aa126712cd737c3234e4e9cb05895b99e37de99fd017634211eed70",
+              "sizeBytes": 180
+            }
+          ]
         }
       ]
     },
