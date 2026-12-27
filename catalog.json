@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:52:06.937Z",
+  "generatedAt": "2026-12-27T10:31:18.578Z",
   "tools": [
     {
       "assets": [
@@ -752,6 +752,109 @@
           "tag": "eucli-run-v0.1.2",
           "updatedAt": "2026-12-18T19:39:19.223800157Z",
           "version": "0.1.2"
+        }
+      ]
+    },
+    {
+      "id": "eucli-search",
+      "name": "eucli-search v0.1.0",
+      "version": "0.1.0",
+      "tag": "eucli-search-v0.1.0",
+      "description": "Plugin-extensible multi-provider AI web search CLI with mode routing, RRF fusion, failover, key rotation, cooldowns, and portable configuration (esearch)",
+      "updatedAt": "2026-12-27T10:31:18.578Z",
+      "assets": [
+        {
+          "name": "eucli-search-v0.1.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-windows-x86_64.zip",
+          "sha256": "7028b115de3b2b6c8ff86bbad0ae0bf7cedb969dbfeb0258c0ea8251bcc1e0c5",
+          "sizeBytes": 3019189
+        },
+        {
+          "name": "esearch.exe",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch.exe",
+          "sha256": "62a74162cd1211f347c59404157f6aec6130d027e413190ad8253acb5ec3af4e",
+          "sizeBytes": 7120384
+        },
+        {
+          "name": "eucli-search-v0.1.0-linux-x86_64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-linux-x86_64.tar.gz",
+          "sha256": "c07f87313a6426ee7e64282d1d16df828fd2f94a0b77e2f3624e5cb2d772cb92",
+          "sizeBytes": 2940335
+        },
+        {
+          "name": "esearch-linux-x86_64",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch-linux-x86_64",
+          "sha256": "fb18b65d2b9dc99b30a89943a0894fd7e732b820248e0cd71b18d7e6328b3393",
+          "sizeBytes": 6897812
+        },
+        {
+          "name": "eucli-search-v0.1.0-linux-aarch64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-linux-aarch64.tar.gz",
+          "sha256": "91a7afdbe2f5228c386a0247df4456bd41146c26017d3b5435919f931a8f1f77",
+          "sizeBytes": 2702063
+        },
+        {
+          "name": "esearch-linux-aarch64",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch-linux-aarch64",
+          "sha256": "6b062c105265c116ea8d42ebebec971179dd176ed7471573ae21df778da71015",
+          "sizeBytes": 6488212
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/SHA256SUMS.txt",
+          "sha256": "3f2d4e81b04b1e276f089c1cf9c079b0e230c1cf1d3bafd2a44e5bce8bdf16fe",
+          "sizeBytes": 571
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "eucli-search-v0.1.0",
+          "updatedAt": "2026-12-27T10:31:18.578Z",
+          "assets": [
+            {
+              "name": "eucli-search-v0.1.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-windows-x86_64.zip",
+              "sha256": "7028b115de3b2b6c8ff86bbad0ae0bf7cedb969dbfeb0258c0ea8251bcc1e0c5",
+              "sizeBytes": 3019189
+            },
+            {
+              "name": "esearch.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch.exe",
+              "sha256": "62a74162cd1211f347c59404157f6aec6130d027e413190ad8253acb5ec3af4e",
+              "sizeBytes": 7120384
+            },
+            {
+              "name": "eucli-search-v0.1.0-linux-x86_64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-linux-x86_64.tar.gz",
+              "sha256": "c07f87313a6426ee7e64282d1d16df828fd2f94a0b77e2f3624e5cb2d772cb92",
+              "sizeBytes": 2940335
+            },
+            {
+              "name": "esearch-linux-x86_64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch-linux-x86_64",
+              "sha256": "fb18b65d2b9dc99b30a89943a0894fd7e732b820248e0cd71b18d7e6328b3393",
+              "sizeBytes": 6897812
+            },
+            {
+              "name": "eucli-search-v0.1.0-linux-aarch64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/eucli-search-v0.1.0-linux-aarch64.tar.gz",
+              "sha256": "91a7afdbe2f5228c386a0247df4456bd41146c26017d3b5435919f931a8f1f77",
+              "sizeBytes": 2702063
+            },
+            {
+              "name": "esearch-linux-aarch64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/esearch-linux-aarch64",
+              "sha256": "6b062c105265c116ea8d42ebebec971179dd176ed7471573ae21df778da71015",
+              "sizeBytes": 6488212
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-search/releases/download/eucli-search-v0.1.0/SHA256SUMS.txt",
+              "sha256": "3f2d4e81b04b1e276f089c1cf9c079b0e230c1cf1d3bafd2a44e5bce8bdf16fe",
+              "sizeBytes": 571
+            }
+          ]
         }
       ]
     },
