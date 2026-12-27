@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:10:57.379Z",
+  "generatedAt": "2026-12-27T21:11:17.272Z",
   "tools": [
     {
       "assets": [
@@ -702,52 +702,52 @@
     },
     {
       "id": "eucli-fetch",
-      "name": "eucli-fetch v0.1.0",
-      "version": "0.1.0",
-      "tag": "eucli-fetch-v0.1.0",
+      "name": "eucli-fetch v0.2.0",
+      "version": "0.2.0",
+      "tag": "eucli-fetch-v0.2.0",
       "description": "Plugin-extensible multi-provider AI web fetch CLI with mode routing, chain failover, native batching, key rotation, cooldowns, and portable configuration (efetch)",
-      "updatedAt": "2026-12-27T20:05:12.109Z",
+      "updatedAt": "2026-12-27T21:11:17.272Z",
       "assets": [
         {
-          "name": "eucli-fetch-v0.1.0-windows-x86_64.zip",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/eucli-fetch-v0.1.0-windows-x86_64.zip",
-          "sha256": "b839a2d602a332a8b6591c37a7741fc1395542503dbd0a34b720f48220204cbb",
-          "sizeBytes": 3004516
+          "name": "eucli-fetch-v0.2.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-windows-x86_64.zip",
+          "sha256": "baec3aed89eaa3c731196756ba9fd7330cb55d933cd04b4dbfb04d9b7f1ad369",
+          "sizeBytes": 3054260
         },
         {
           "name": "efetch.exe",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/efetch.exe",
-          "sha256": "7eac762822be9d501b8847fdf43877eeca023c9d8875a65609ea3de7e01eea2e",
-          "sizeBytes": 7084032
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch.exe",
+          "sha256": "4a9556a5e6369fd63bbda2d182fbcec76f34aa266e8eff50ff2f16ab4f0a6df5",
+          "sizeBytes": 7197696
         },
         {
-          "name": "eucli-fetch-v0.1.0-linux-x86_64.tar.gz",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/eucli-fetch-v0.1.0-linux-x86_64.tar.gz",
-          "sha256": "2628d1fff14c3bcec0cdb4d4aaf02973d736fbaeada991b6a7184f5a6dcdf73e",
-          "sizeBytes": 2926301
+          "name": "eucli-fetch-v0.2.0-linux-x86_64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-linux-x86_64.tar.gz",
+          "sha256": "e671b388d5a57d4e4aacb4688bc00da509b87936ba96f3cc3e2fe7ad5e92f832",
+          "sizeBytes": 2974389
         },
         {
           "name": "efetch-linux-x86_64",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/efetch-linux-x86_64",
-          "sha256": "4b13d4a8036cf712b74316ec1114e33839f1eaede0a07d8726cf90b6ef507202",
-          "sizeBytes": 6869140
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch-linux-x86_64",
+          "sha256": "125a7e28832cbe4666c012f0ea681a156461f64dc5a0e30258e74874661202a2",
+          "sizeBytes": 6979732
         },
         {
-          "name": "eucli-fetch-v0.1.0-linux-aarch64.tar.gz",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/eucli-fetch-v0.1.0-linux-aarch64.tar.gz",
-          "sha256": "c08cd4603263848bf6a93cfcd618134c5e2220f63d9a3b7e6cfd7df511843e23",
-          "sizeBytes": 2687390
+          "name": "eucli-fetch-v0.2.0-linux-aarch64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-linux-aarch64.tar.gz",
+          "sha256": "522cfe07fc67bd6839e5b0e6b6cdec95b020120dbdd188b4e9d81e1b8474e472",
+          "sizeBytes": 2730539
         },
         {
           "name": "efetch-linux-aarch64",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/efetch-linux-aarch64",
-          "sha256": "47d771160a45b4736400aa84d290588a900ff5f2d2c0fbd954171e372e0b3dd1",
-          "sizeBytes": 6422676
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch-linux-aarch64",
+          "sha256": "20827a8ac2ce23c963cf4cd03fc5f971d217c04ce0017daa94843c64b2c15a3c",
+          "sizeBytes": 6553748
         },
         {
           "name": "SHA256SUMS.txt",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/SHA256SUMS.txt",
-          "sha256": "08ece6c050f8686e898f5de2e786d735185b96d04a63c070ac9fe8eba06b64c0",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/SHA256SUMS.txt",
+          "sha256": "d21f3bbdeb9eb5c9ddd836f33d7a9b7fb613f6ab2eb7e6445e0745749956742e",
           "sizeBytes": 565
         }
       ],
@@ -797,6 +797,55 @@
               "name": "SHA256SUMS.txt",
               "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.1.0/SHA256SUMS.txt",
               "sha256": "08ece6c050f8686e898f5de2e786d735185b96d04a63c070ac9fe8eba06b64c0",
+              "sizeBytes": 565
+            }
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "tag": "eucli-fetch-v0.2.0",
+          "updatedAt": "2026-12-27T21:11:17.272Z",
+          "assets": [
+            {
+              "name": "eucli-fetch-v0.2.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-windows-x86_64.zip",
+              "sha256": "baec3aed89eaa3c731196756ba9fd7330cb55d933cd04b4dbfb04d9b7f1ad369",
+              "sizeBytes": 3054260
+            },
+            {
+              "name": "efetch.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch.exe",
+              "sha256": "4a9556a5e6369fd63bbda2d182fbcec76f34aa266e8eff50ff2f16ab4f0a6df5",
+              "sizeBytes": 7197696
+            },
+            {
+              "name": "eucli-fetch-v0.2.0-linux-x86_64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-linux-x86_64.tar.gz",
+              "sha256": "e671b388d5a57d4e4aacb4688bc00da509b87936ba96f3cc3e2fe7ad5e92f832",
+              "sizeBytes": 2974389
+            },
+            {
+              "name": "efetch-linux-x86_64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch-linux-x86_64",
+              "sha256": "125a7e28832cbe4666c012f0ea681a156461f64dc5a0e30258e74874661202a2",
+              "sizeBytes": 6979732
+            },
+            {
+              "name": "eucli-fetch-v0.2.0-linux-aarch64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/eucli-fetch-v0.2.0-linux-aarch64.tar.gz",
+              "sha256": "522cfe07fc67bd6839e5b0e6b6cdec95b020120dbdd188b4e9d81e1b8474e472",
+              "sizeBytes": 2730539
+            },
+            {
+              "name": "efetch-linux-aarch64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/efetch-linux-aarch64",
+              "sha256": "20827a8ac2ce23c963cf4cd03fc5f971d217c04ce0017daa94843c64b2c15a3c",
+              "sizeBytes": 6553748
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-fetch/releases/download/eucli-fetch-v0.2.0/SHA256SUMS.txt",
+              "sha256": "d21f3bbdeb9eb5c9ddd836f33d7a9b7fb613f6ab2eb7e6445e0745749956742e",
               "sizeBytes": 565
             }
           ]
