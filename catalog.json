@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:38:11.001Z",
+  "generatedAt": "2026-12-29T15:15:20.176Z",
   "tools": [
     {
       "assets": [
@@ -161,52 +161,52 @@
     },
     {
       "id": "eucli-as",
-      "name": "eucli-as v0.2.0",
-      "version": "0.2.0",
-      "tag": "eucli-as-v0.2.0",
+      "name": "eucli-as v0.3.0",
+      "version": "0.3.0",
+      "tag": "eucli-as-v0.3.0",
       "description": "eucli-agent-scheduler 独立薄命令行客户端（纯显式配置、JSON/NDJSON 输出）",
-      "updatedAt": "2026-12-27T16:34:31.254Z",
+      "updatedAt": "2026-12-29T15:15:20.176Z",
       "assets": [
         {
-          "name": "eucli-as-v0.2.0-windows-x86_64.zip",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as-v0.2.0-windows-x86_64.zip",
-          "sha256": "9484304a7c35c0b444f08419727922fd0f849ae9a1d81dcb2b9a0466e9b93e37",
-          "sizeBytes": 2872019
+          "name": "eucli-as-v0.3.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-windows-x86_64.zip",
+          "sha256": "980b67e1237fb26ae1ff945707a970d184298f0a4662540efa969eb2f4774d9b",
+          "sizeBytes": 3264851
         },
         {
           "name": "eucli-as.exe",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as.exe",
-          "sha256": "788893997cdbe80990af677d5fb7738df901ec0a24467a58f9b10c5ba28c9c2d",
-          "sizeBytes": 6875648
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as.exe",
+          "sha256": "156f0194415db6aaeae3d93fc1dd01d729d0ab9d1cf49adfe010fd98ae008dae",
+          "sizeBytes": 8246784
         },
         {
-          "name": "eucli-as-v0.2.0-linux-x86_64.tar.gz",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as-v0.2.0-linux-x86_64.tar.gz",
-          "sha256": "6b7cbf07578418859f81935191f86f7d261e80dd55594f836c17663708c14417",
-          "sizeBytes": 2275665
+          "name": "eucli-as-v0.3.0-linux-x86_64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-linux-x86_64.tar.gz",
+          "sha256": "4d87bf235db1a5b1297acf58679f03256e6a8340eba0f8b44c5b0e498d7196cd",
+          "sizeBytes": 2664865
         },
         {
           "name": "eucli-as-linux-x86_64",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as-linux-x86_64",
-          "sha256": "7e7784efe107b140d8884ca10875266bd4000b8ba5678dad0d4e0e7008139736",
-          "sizeBytes": 6866976
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-linux-x86_64",
+          "sha256": "54ed69c6c6a893c7ff80b948d65c54c32a5ce5e4243db5075954a13652073dcb",
+          "sizeBytes": 8277008
         },
         {
-          "name": "eucli-as-v0.2.0-linux-aarch64.tar.gz",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as-v0.2.0-linux-aarch64.tar.gz",
-          "sha256": "2a03a97abe94692cd2645f461fa87ce26d37f3e34179e54f5db116254f125db8",
-          "sizeBytes": 2210202
+          "name": "eucli-as-v0.3.0-linux-aarch64.tar.gz",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-linux-aarch64.tar.gz",
+          "sha256": "7425e25ca787ded840f570581cacb563658beff51425e14a1470171e3f75682b",
+          "sizeBytes": 2580381
         },
         {
           "name": "eucli-as-linux-aarch64",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/eucli-as-linux-aarch64",
-          "sha256": "c535dde0aa4b738dda52dd316bb07495fb8908593c36693fee6dc6140ad2768b",
-          "sizeBytes": 6341056
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-linux-aarch64",
+          "sha256": "094c6dbfb3f9850650a96c758904d6cd2bca4a71dbbed0a166077037d637aaf6",
+          "sizeBytes": 7556960
         },
         {
           "name": "SHA256SUMS.txt",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/SHA256SUMS.txt",
-          "sha256": "72cb2fe3fc706fb69bcd05053fb07a6288a8cb668325f4401c7e154d340b5700",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/SHA256SUMS.txt",
+          "sha256": "373e572cd19e33cb4ce5dcb428eef81411ce54779068b282e8b1c1961dd5ff89",
           "sizeBytes": 562
         }
       ],
@@ -256,6 +256,55 @@
               "name": "SHA256SUMS.txt",
               "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.2.0/SHA256SUMS.txt",
               "sha256": "72cb2fe3fc706fb69bcd05053fb07a6288a8cb668325f4401c7e154d340b5700",
+              "sizeBytes": 562
+            }
+          ]
+        },
+        {
+          "version": "0.3.0",
+          "tag": "eucli-as-v0.3.0",
+          "updatedAt": "2026-12-29T15:15:20.176Z",
+          "assets": [
+            {
+              "name": "eucli-as-v0.3.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-windows-x86_64.zip",
+              "sha256": "980b67e1237fb26ae1ff945707a970d184298f0a4662540efa969eb2f4774d9b",
+              "sizeBytes": 3264851
+            },
+            {
+              "name": "eucli-as.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as.exe",
+              "sha256": "156f0194415db6aaeae3d93fc1dd01d729d0ab9d1cf49adfe010fd98ae008dae",
+              "sizeBytes": 8246784
+            },
+            {
+              "name": "eucli-as-v0.3.0-linux-x86_64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-linux-x86_64.tar.gz",
+              "sha256": "4d87bf235db1a5b1297acf58679f03256e6a8340eba0f8b44c5b0e498d7196cd",
+              "sizeBytes": 2664865
+            },
+            {
+              "name": "eucli-as-linux-x86_64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-linux-x86_64",
+              "sha256": "54ed69c6c6a893c7ff80b948d65c54c32a5ce5e4243db5075954a13652073dcb",
+              "sizeBytes": 8277008
+            },
+            {
+              "name": "eucli-as-v0.3.0-linux-aarch64.tar.gz",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-v0.3.0-linux-aarch64.tar.gz",
+              "sha256": "7425e25ca787ded840f570581cacb563658beff51425e14a1470171e3f75682b",
+              "sizeBytes": 2580381
+            },
+            {
+              "name": "eucli-as-linux-aarch64",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/eucli-as-linux-aarch64",
+              "sha256": "094c6dbfb3f9850650a96c758904d6cd2bca4a71dbbed0a166077037d637aaf6",
+              "sizeBytes": 7556960
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/eucli-as-v0.3.0/SHA256SUMS.txt",
+              "sha256": "373e572cd19e33cb4ce5dcb428eef81411ce54779068b282e8b1c1961dd5ff89",
               "sizeBytes": 562
             }
           ]
