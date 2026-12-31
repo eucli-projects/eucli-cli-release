@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:34:24.740Z",
+  "generatedAt": "2026-12-31T19:51:15.121Z",
   "tools": [
     {
       "assets": [
@@ -1105,28 +1105,28 @@
     },
     {
       "id": "eucli-repodesk",
-      "name": "eucli-repodesk v0.16.0",
-      "version": "0.16.0",
-      "tag": "eucli-repodesk-v0.16.0",
+      "name": "eucli-repodesk v0.17.0",
+      "version": "0.17.0",
+      "tag": "eucli-repodesk-v0.17.0",
       "description": "eucli-repodesk 的命令行客户端（eucli-rd）：仓库与开发空间登记、只读分支与 Git 查询",
-      "updatedAt": "2026-12-31T18:34:24.740Z",
+      "updatedAt": "2026-12-31T19:51:15.121Z",
       "assets": [
         {
-          "name": "eucli-repodesk-v0.16.0-windows-x86_64.zip",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.16.0/eucli-repodesk-v0.16.0-windows-x86_64.zip",
-          "sha256": "2874031dda70c469132c32cf3c789d2a4729b8a79d9fc5b83909ac9ac43c5c8a",
-          "sizeBytes": 2949742
+          "name": "eucli-repodesk-v0.17.0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/eucli-repodesk-v0.17.0-windows-x86_64.zip",
+          "sha256": "f85cf60dc1c6643bde1d2f7951b35d5c642e288078c1475698c8702058390973",
+          "sizeBytes": 3230367
         },
         {
           "name": "eucli-rd.exe",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.16.0/eucli-rd.exe",
-          "sha256": "c9c03aa7788279ad0e874bf0965e388b9795b444751827c0dde4b7663f9f7da9",
-          "sizeBytes": 7013376
+          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/eucli-rd.exe",
+          "sha256": "ff1d472513720921dd2060097b28ec4c29a09abad22850399ee046cb1304472d",
+          "sizeBytes": 7589376
         },
         {
           "name": "SHA256SUMS.txt",
-          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.16.0/SHA256SUMS.txt",
-          "sha256": "fb0ec65f1f36d2a1a562de7dacedd77766db81445979083683904f59634976af",
+          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/SHA256SUMS.txt",
+          "sha256": "fceb828b4d929000d0f63a13805404fbfe3c9558c042b2ebc38046f2d0269f4f",
           "sizeBytes": 187
         }
       ],
@@ -1327,6 +1327,31 @@
               "name": "SHA256SUMS.txt",
               "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.16.0/SHA256SUMS.txt",
               "sha256": "fb0ec65f1f36d2a1a562de7dacedd77766db81445979083683904f59634976af",
+              "sizeBytes": 187
+            }
+          ]
+        },
+        {
+          "version": "0.17.0",
+          "tag": "eucli-repodesk-v0.17.0",
+          "updatedAt": "2026-12-31T19:51:15.121Z",
+          "assets": [
+            {
+              "name": "eucli-repodesk-v0.17.0-windows-x86_64.zip",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/eucli-repodesk-v0.17.0-windows-x86_64.zip",
+              "sha256": "f85cf60dc1c6643bde1d2f7951b35d5c642e288078c1475698c8702058390973",
+              "sizeBytes": 3230367
+            },
+            {
+              "name": "eucli-rd.exe",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/eucli-rd.exe",
+              "sha256": "ff1d472513720921dd2060097b28ec4c29a09abad22850399ee046cb1304472d",
+              "sizeBytes": 7589376
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/eucli-repodesk-v0.17.0/SHA256SUMS.txt",
+              "sha256": "fceb828b4d929000d0f63a13805404fbfe3c9558c042b2ebc38046f2d0269f4f",
               "sizeBytes": 187
             }
           ]
